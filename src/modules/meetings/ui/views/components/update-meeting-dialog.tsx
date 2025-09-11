@@ -2,7 +2,7 @@ import { ResponsiveDialog } from "@/components/responsive-dialog";
 
 import { MeetingForm } from "./meeting-form";
 
-import { MeetingGetOne } from "../types";
+import { MeetingGetOne } from "../../../types";
 
 interface UpdateMeetingDialogProps {
   open: boolean;
