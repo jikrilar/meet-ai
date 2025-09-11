@@ -2,7 +2,7 @@ import { SearchIcon } from "lucide-react";
 
 import { Input } from "@/components/ui/input";
 
-import { useMeetingsFilters } from "../hooks/use-meetings-filters";
+import { useMeetingsFilters } from "../../../hooks/use-meetings-filters";
 
 export const MeetingsSearchFilter = () => {
   const [filters, setFilters] = useMeetingsFilters();

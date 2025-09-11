@@ -1,8 +1,8 @@
-import { MeetingGetOne } from "../types";
+import { MeetingGetOne } from "../../../types";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTRPC } from "@/trpc/client";
 import { useForm } from "react-hook-form";
-import { meetingsInsertSchema } from "../schemas";
+import { meetingsInsertSchema } from "../../../schemas";
 import z from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 
@@ -21,7 +21,7 @@ import { toast } from "sonner";
 import { useState } from "react";
 import { CommandSelect } from "@/components/command-select";
 import { GeneratedAvatar } from "@/components/generated-avatar";
-import { NewMeetingDialog } from "@/modules/meetings/components/new-meeting-dialog";
+import { NewMeetingDialog } from "@/modules/meetings/ui/views/components/new-meeting-dialog";
 
 interface MeetingFormProps {
   onSuccess?: (id?: string) => void;

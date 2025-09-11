@@ -1,8 +1,8 @@
-import { AgentGetOne } from "../types";
+import { AgentGetOne } from "../../types";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTRPC } from "@/trpc/client";
 import { useForm } from "react-hook-form";
-import { agentsInsertSchema } from "../schemas";
+import { agentsInsertSchema } from "../../schemas";
 import z from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 

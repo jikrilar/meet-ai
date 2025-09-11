@@ -3,7 +3,7 @@
 import { format } from "date-fns";
 import humanizeDuration from "humanize-duration";
 import { ColumnDef } from "@tanstack/react-table";
-import { MeetingsGetMany } from "../types";
+import { MeetingsGetMany } from "../../../types";
 import { GeneratedAvatar } from "@/components/generated-avatar";
 import { Badge } from "@/components/ui/badge";
 

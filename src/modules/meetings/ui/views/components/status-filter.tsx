@@ -8,8 +8,8 @@ import {
 
 import { CommandSelect } from "@/components/command-select";
 
-import { MeetingStatus } from "../types";
-import { useMeetingsFilters } from "../hooks/use-meetings-filters";
+import { MeetingStatus } from "../../../types";
+import { useMeetingsFilters } from "../../../hooks/use-meetings-filters";
 
 const options = [
   {
