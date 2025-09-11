@@ -21,7 +21,7 @@ import { toast } from "sonner";
 import { useState } from "react";
 import { CommandSelect } from "@/components/command-select";
 import { GeneratedAvatar } from "@/components/generated-avatar";
-import { NewAgentDialog } from "@/modules/agents/components/new-agent-dialog";
+import { NewMeetingDialog } from "@/modules/meetings/components/new-meeting-dialog";
 
 interface MeetingFormProps {
   onSuccess?: (id?: string) => void;
@@ -108,7 +108,7 @@ export const MeetingForm = ({
 
   return (
     <>
-      <NewAgentDialog
+      <NewMeetingDialog
         open={openNewAgentDialog}
         onOpenChange={setOpenNewAgentDialog}
       />
