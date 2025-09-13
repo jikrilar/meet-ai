@@ -12,7 +12,8 @@ export const DashboardNavbar = () => {
 
   useEffect(() => {
     const down = (e: globalThis.KeyboardEvent) => {
-      if (e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey)) {
+      const key = e.key?.toLowerCase?.();
+      if (key === "k" && (e.metaKey || e.ctrlKey)) {
         e.preventDefault();
         setCommandOpen((open) => !open);
       }
