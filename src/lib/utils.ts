@@ -8,6 +8,7 @@ export function cn(...inputs: ClassValue[]) {
 
 export function formatDuration(seconds: number) {
   return humanizeDuration(seconds * 1000, {
+    language: "id",
     largest: 1,
     round: true,
     units: ["h", "m", "s"],

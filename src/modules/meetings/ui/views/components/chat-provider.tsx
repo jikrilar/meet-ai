@@ -15,8 +15,8 @@ export const ChatProvider = ({ meetingId, meetingName }: Props) => {
   if (isPending || !data?.user) {
     return (
       <LoadingState
-        title="Loading..."
-        description="Please wait while we load the chat"
+        title="Memuat..."
+        description="Harap tunggu sementara kami memuat obrolan"
       />
     );
   }

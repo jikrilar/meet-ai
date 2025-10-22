@@ -21,8 +21,8 @@ import { toast } from "sonner";
 import { useState } from "react";
 import { CommandSelect } from "@/components/command-select";
 import { GeneratedAvatar } from "@/components/generated-avatar";
-import { NewMeetingDialog } from "@/modules/meetings/ui/views/components/new-meeting-dialog";
 import { useRouter } from "next/navigation";
+import { NewAgentDialog } from "@/modules/agents/ui/components/new-agent-dialog";
 
 interface MeetingFormProps {
   onSuccess?: (id?: string) => void;
@@ -112,7 +112,7 @@ export const MeetingForm = ({
 
   return (
     <>
-      <NewMeetingDialog
+      <NewAgentDialog
         open={openNewAgentDialog}
         onOpenChange={setOpenNewAgentDialog}
       />
@@ -123,9 +123,9 @@ export const MeetingForm = ({
             control={form.control}
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Name</FormLabel>
+                <FormLabel>Nama</FormLabel>
                 <FormControl>
-                  <Input {...field} placeholder="e.g. Math consultations" />
+                  <Input {...field} placeholder="Konsultasi matematika" />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -136,7 +136,7 @@ export const MeetingForm = ({
             control={form.control}
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Agent</FormLabel>
+                <FormLabel>Agen AI</FormLabel>
                 <FormControl>
                   <CommandSelect
                     options={(agents.data?.items ?? []).map((agent) => ({
@@ -156,17 +156,17 @@ export const MeetingForm = ({
                     onSelect={field.onChange}
                     onSearch={setAgentSearch}
                     value={field.value}
-                    placeholder="Select an agent"
+                    placeholder="Pilih seorang agen"
                   />
                 </FormControl>
                 <FormDescription>
-                  Not found what you&apos;re looking for?{" "}
+                  Tidak menemukan agen yang kamu cari?{" "}
                   <button
                     type="button"
                     className="text-primary hover:underline"
                     onClick={() => setOpenNewAgentDialog(true)}
                   >
-                    Create new agent
+                    Buat agen baru
                   </button>
                 </FormDescription>
                 <FormMessage />
@@ -181,11 +181,11 @@ export const MeetingForm = ({
                 type="button"
                 onClick={() => onCancel()}
               >
-                Cancel
+                Batal
               </Button>
             )}
             <Button disabled={isPending} type="submit">
-              {isEdit ? "Update" : "Create"}
+              {isEdit ? "Perbarui" : "Buat"}
             </Button>
           </div>
         </form>

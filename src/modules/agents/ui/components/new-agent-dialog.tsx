@@ -9,8 +9,8 @@ interface NewAgentDialogProps {
 export const NewAgentDialog = ({ open, onOpenChange }: NewAgentDialogProps) => {
   return (
     <ResponsiveDialog
-      title="New Agent"
-      description="Create a new agent"
+      title="Agen Baru"
+      description="Buat agen AI baru"
       open={open}
       onOpenChange={onOpenChange}
     >

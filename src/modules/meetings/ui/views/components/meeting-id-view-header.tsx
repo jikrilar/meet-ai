@@ -41,7 +41,7 @@ export const MeetingIdViewHeader = ({
         <BreadcrumbList>
           <BreadcrumbItem>
             <BreadcrumbLink asChild className="font-medium text-xl">
-              <Link href="/meetings">My Meetings</Link>
+              <Link href="/meetings">Pertemuan Saya</Link>
             </BreadcrumbLink>
           </BreadcrumbItem>
           <BreadcrumbSeparator className="text-foreground text-xl font-medium [&>svg]:size-4">
@@ -67,11 +67,11 @@ export const MeetingIdViewHeader = ({
         <DropdownMenuContent align="end">
           <DropdownMenuItem onClick={onEdit}>
             <PencilIcon className="size-4 text-black" />
-            Edit
+            Ubah
           </DropdownMenuItem>
           <DropdownMenuItem onClick={onRemove}>
             <TrashIcon className="size-4 text-black" />
-            Delete
+            Hapus
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>

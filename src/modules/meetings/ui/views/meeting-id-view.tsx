@@ -31,8 +31,8 @@ export const MeetingIdView = ({ meetingId }: Props) => {
   const [updateMeetingDialogOpen, setUpdateMeetingDialogOpen] = useState(false);
 
   const [RemoveConfirmation, confirmRemove] = useConfirm(
-    "Are you sure?",
-    "The following action will remove this meeting"
+    "Apa kamu yakin?",
+    "Tindakan berikut akan menghapus pertemuan ini"
   );
 
   const { data } = useSuspenseQuery(
@@ -101,8 +101,8 @@ export const MeetingIdView = ({ meetingId }: Props) => {
 export const MeetingIdViewLoading = () => {
   return (
     <LoadingState
-      title="Loading Meetings"
-      description="This may take a few seconds..."
+      title="Memuat Pertemuan"
+      description="Ini mungkin memakan waktu beberapa detik..."
     />
   );
 };
@@ -110,8 +110,8 @@ export const MeetingIdViewLoading = () => {
 export const MeetingIdViewError = () => {
   return (
     <ErrorState
-      title="Error Loading Meetings"
-      description="Please try again later"
+      title="Kesalahan Memuat Pertemuan"
+      description="Coba kembali beberapa saat lagi"
     />
   );
 };

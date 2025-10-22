@@ -36,8 +36,8 @@ export const MeetingsView = () => {
       />
       {data.items.length === 0 && (
         <EmptyState
-          title="Create your first meeting"
-          description="Schedule a meeting to connect with others. Each meeting lets you collaborate, share ideas, and interact with participants in real time"
+          title="Buat pertemuan pertama Anda"
+          description="Jadwalkan pertemuan untuk terhubung dengan orang lain. Setiap pertemuan memungkinkan Anda berkolaborasi, berbagi ide, dan berinteraksi dengan peserta secara langsung."
         />
       )}
     </div>
@@ -47,8 +47,8 @@ export const MeetingsView = () => {
 export const MeetingsViewLoading = () => {
   return (
     <LoadingState
-      title="Loading Meetings"
-      description="This may take a few seconds..."
+      title="Memuat Pertemuan"
+      description="Ini mungkin memakan waktu beberapa detik..."
     />
   );
 };
@@ -56,8 +56,8 @@ export const MeetingsViewLoading = () => {
 export const MeetingsViewError = () => {
   return (
     <ErrorState
-      title="Error Loading Meetings"
-      description="Something went wrong"
+      title="Kesalahan Memuat Pertemuan"
+      description="Coba kembali dalam beberapa saat"
     />
   );
 };

@@ -32,6 +32,14 @@ const statusColorMap = {
   processing: "bg-gray-300/20 text-gray-800 border-gray-800/5",
 };
 
+const statusLabelMap: Record<string, string> = {
+  upcoming: "Mendatang",
+  active: "Berlangsung",
+  completed: "Selesai",
+  processing: "Diproses",
+  cancelled: "Dibatalkan",
+};
+
 export const columns: ColumnDef<MeetingsGetMany[number]>[] = [
   {
     accessorKey: "name",
@@ -80,7 +88,7 @@ export const columns: ColumnDef<MeetingsGetMany[number]>[] = [
               row.original.status === "processing" && "animate-spin"
             )}
           />
-          {row.original.status}
+          {statusLabelMap[row.original.status]}
         </Badge>
       );
     },
@@ -96,7 +104,7 @@ export const columns: ColumnDef<MeetingsGetMany[number]>[] = [
         <ClockFadingIcon className="text-blue-700" />
         {row.original.duration
           ? formatDuration(row.original.duration)
-          : "No duration"}
+          : "Tidak ada durasi"}
       </Badge>
     ),
   },

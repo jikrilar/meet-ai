@@ -88,7 +88,7 @@ export const meetingsRouter = createTRPCRouter({
       const agentSpeakers = await db
         .select()
         .from(agents)
-        .where(inArray(user.id, speakerIds))
+        .where(inArray(agents.id, speakerIds))
         .then((agents) =>
           agents.map((agent) => ({
             ...agent,
@@ -213,7 +213,7 @@ export const meetingsRouter = createTRPCRouter({
           },
           settings_override: {
             transcription: {
-              language: "en",
+              language: "id",
               mode: "auto-on",
               closed_caption_mode: "auto-on",
             },

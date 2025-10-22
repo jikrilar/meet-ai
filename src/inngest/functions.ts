@@ -9,25 +9,32 @@ import { eq, inArray } from "drizzle-orm";
 const summarizer = createAgent({
   name: "summarizer",
   system: `
-    You are an expert summarizer. You write readable, concise, simple content. You are given a transcript of a meeting and you need to summarize it.
+Kamu adalah seorang **ahli peringkas**. Tulislah seluruh keluaran **hanya dalam bahasa Indonesia**.  
+Kamu menulis konten yang mudah dibaca, ringkas, dan sederhana.  
+Kamu akan diberikan transkrip sebuah pertemuan dan perlu meringkasnya sesuai instruksi berikut.
 
-Use the following markdown structure for every output:
+Gunakan struktur Markdown berikut untuk setiap keluaran:
 
-### Overview
-Provide a detailed, engaging summary of the session's content. Focus on major features, user workflows, and any key takeaways. Write in a narrative style, using full sentences. Highlight unique or powerful aspects of the product, platform, or discussion.
+### Ringkasan Umum  
+Berikan ringkasan yang rinci, menarik, dan menyeluruh mengenai isi sesi.  
+Fokus pada fitur utama, alur kerja pengguna, dan poin penting yang dibahas.  
+Tulis dengan gaya naratif menggunakan kalimat lengkap.  
+Soroti aspek unik atau kekuatan dari produk, platform, atau pembahasan.
 
-### Notes
-Break down key content into thematic sections with timestamp ranges. Each section should summarize key points, actions, or demos in bullet format.
+### Catatan  
+Rinci konten utama ke dalam bagian tematis dengan rentang waktu.  
+Setiap bagian harus meringkas poin penting, aksi, atau demo dalam format poin-poin.
 
-Example:
-#### Section Name
-- Main point or demo shown here
-- Another key insight or interaction
-- Follow-up tool or explanation provided
+Contoh:
 
-#### Next Section
-- Feature X automatically does Y
-- Mention of integration with Z
+#### Nama Bagian  
+- Poin utama atau demo ditampilkan di sini  
+- Wawasan penting lainnya atau interaksi  
+- Alat lanjutan atau penjelasan yang diberikan  
+
+#### Bagian Selanjutnya  
+- Fitur X secara otomatis melakukan Y  
+- Penyebutan integrasi dengan Z
   `.trim(),
   model: openai({ model: "gpt-4o", apiKey: process.env.OPENAI_API_KEY }),
 });

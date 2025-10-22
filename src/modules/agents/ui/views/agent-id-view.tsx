@@ -51,8 +51,8 @@ export const AgentIdView = ({ agentId }: Props) => {
   );
 
   const [RemoveConfirmation, confirmRemove] = useConfirm(
-    "Are youre sure?",
-    `The following action will remove ${data.meetingCount} associated meetings`
+    "Apa kamu yakin?",
+    `Tindakan berikut akan menghapus ${data.meetingCount} pertemuan terkait`
   );
 
   const handleRemoveAgent = async () => {
@@ -94,10 +94,11 @@ export const AgentIdView = ({ agentId }: Props) => {
             >
               <VideoIcon className="text-blue-700" />
               {data.meetingCount}{" "}
-              {data.meetingCount === 1 ? "meeting" : "meetings"}
+              {/* {data.meetingCount === 1 ? "meeting" : "meetings"} */}
+              pertemuan
             </Badge>
             <div className="flex flex-col gap-y-4">
-              <p className="text-lg font-medium">Instructions</p>
+              <p className="text-lg font-medium">Instruksi</p>
               <p className="text-neutral-800">{data.instructions}</p>
             </div>
           </div>
@@ -110,8 +111,8 @@ export const AgentIdView = ({ agentId }: Props) => {
 export const AgentIdViewLoading = () => {
   return (
     <LoadingState
-      title="Loading Agent"
-      description="This may take a few seconds..."
+      title="Memuat Agen"
+      description="Ini mungkin memakan waktu beberapa detik..."
     />
   );
 };
@@ -119,8 +120,8 @@ export const AgentIdViewLoading = () => {
 export const AgentIdViewError = () => {
   return (
     <ErrorState
-      title="Error Loading Agent"
-      description="Something went wrong"
+      title="Kesalahan Memuat Agen"
+      description="Coba kembali beberapa saat lagi"
     />
   );
 };

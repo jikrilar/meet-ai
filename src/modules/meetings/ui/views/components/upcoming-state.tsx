@@ -18,8 +18,8 @@ export const UpcomingState = ({
     <div className="bg-white rounded-lg px-4 py-5 flex flex-col gap-y-8 items-center justify-center">
       <EmptyState
         image="/upcoming.svg"
-        title="Not started yet"
-        description="Once you start this meeting, a summary will appear here"
+        title="Belum dimulai"
+        description="Setelah Anda memulai pertemuan ini, ringkasan akan muncul di sini"
       />
       <div className="flex flex-col-reverse lg:flex-row lg:justify-center items-center gap-2 w-full">
         <Button
@@ -29,12 +29,12 @@ export const UpcomingState = ({
           disabled={isCancelling}
         >
           <BanIcon />
-          Cancel meeting
+          Batalkan pertemuan
         </Button>
         <Button disabled={isCancelling} asChild className="w-full lg:w-auto">
           <Link href={`/call/${meetingId}`}>
             <VideoIcon />
-            Start meeting
+            Mulai pertemuan
           </Link>
         </Button>
       </div>

@@ -18,7 +18,7 @@ const options = [
     children: (
       <div className="flex items-center gap-x-2 capitalize">
         <ClockArrowUpIcon />
-        {MeetingStatus.Upcoming}
+        {MeetingStatus.Upcoming ? "Mendatang" : null}
       </div>
     ),
   },
@@ -28,7 +28,7 @@ const options = [
     children: (
       <div className="flex items-center gap-x-2 capitalize">
         <CircleCheckIcon />
-        {MeetingStatus.Completed}
+        {MeetingStatus.Completed ? "Selesai" : null}
       </div>
     ),
   },
@@ -38,7 +38,7 @@ const options = [
     children: (
       <div className="flex items-center gap-x-2 capitalize">
         <VideoIcon />
-        {MeetingStatus.Active}
+        {MeetingStatus.Active ? "Berlangsung" : null}
       </div>
     ),
   },
@@ -48,7 +48,7 @@ const options = [
     children: (
       <div className="flex items-center gap-x-2 capitalize">
         <LoaderIcon />
-        {MeetingStatus.Processing}
+        {MeetingStatus.Processing ? "Diproses" : null}
       </div>
     ),
   },
@@ -58,7 +58,7 @@ const options = [
     children: (
       <div className="flex items-center gap-x-2 capitalize">
         <CircleXIcon />
-        {MeetingStatus.Cancelled}
+        {MeetingStatus.Cancelled ? "Dibatalkan" : null}
       </div>
     ),
   },

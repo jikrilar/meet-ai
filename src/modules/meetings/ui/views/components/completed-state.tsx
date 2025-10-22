@@ -34,28 +34,28 @@ export const CompletedState = ({ data }: Props) => {
                 className="text-muted-foreground rounded-none bg-background data-[state=active]:shadow-none border-b-2 border-transparent data-[state=active]:border-b-primary data-[state=active]:text-accent-foreground h-full hover:text-accent-foreground"
               >
                 <BookOpenTextIcon />
-                Summary
+                Ringkasan
               </TabsTrigger>
               <TabsTrigger
                 value="transcript"
                 className="text-muted-foreground rounded-none bg-background data-[state=active]:shadow-none border-b-2 border-transparent data-[state=active]:border-b-primary data-[state=active]:text-accent-foreground h-full hover:text-accent-foreground"
               >
                 <FileTextIcon />
-                Transcript
+                Transkrip Percakapan
               </TabsTrigger>
               <TabsTrigger
                 value="recording"
                 className="text-muted-foreground rounded-none bg-background data-[state=active]:shadow-none border-b-2 border-transparent data-[state=active]:border-b-primary data-[state=active]:text-accent-foreground h-full hover:text-accent-foreground"
               >
                 <FileVideoIcon />
-                Recording
+                Rekaman
               </TabsTrigger>
               <TabsTrigger
                 value="chat"
                 className="text-muted-foreground rounded-none bg-background data-[state=active]:shadow-none border-b-2 border-transparent data-[state=active]:border-b-primary data-[state=active]:text-accent-foreground h-full hover:text-accent-foreground"
               >
                 <SparklesIcon />
-                Ask AI
+                Tanya AI
               </TabsTrigger>
             </TabsList>
             <ScrollBar orientation="horizontal" />
@@ -96,7 +96,7 @@ export const CompletedState = ({ data }: Props) => {
               </div>
               <div className="flex gap-x-2 items-center">
                 <SparklesIcon className="size-4" />
-                <p>General summary</p>
+                <p>Ringkasan umum</p>
               </div>
               <Badge
                 variant="outline"

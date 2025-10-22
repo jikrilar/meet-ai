@@ -19,8 +19,8 @@ export const CallView = ({ meetingId }: Props) => {
     return (
       <div className="flex h-screen items-center justify-center">
         <ErrorState
-          title="Meeting has ended"
-          description="You can no longer join this meeting"
+          title="Pertemuan telah berakhir"
+          description="Anda tidak dapat lagi bergabung dalam pertemuan ini"
         />
       </div>
     );

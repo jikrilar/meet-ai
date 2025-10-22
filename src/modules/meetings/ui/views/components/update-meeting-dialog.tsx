@@ -17,8 +17,8 @@ export const UpdateMeetingDialog = ({
 }: UpdateMeetingDialogProps) => {
   return (
     <ResponsiveDialog
-      title="Edit Meeting"
-      description="Edit the meeting details"
+      title="Ubah pertemuan"
+      description="Ubah detail pertemuan"
       open={open}
       onOpenChange={onOpenChange}
     >

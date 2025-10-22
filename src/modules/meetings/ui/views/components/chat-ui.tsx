@@ -60,8 +60,8 @@ export const ChatUI = ({
   if (!client) {
     return (
       <LoadingState
-        title="Loading Chat"
-        description="This may take a few seconds"
+        title="Memuat Obrolan"
+        description="Ini mungkin memakan waktu beberapa detik..."
       />
     );
   }
