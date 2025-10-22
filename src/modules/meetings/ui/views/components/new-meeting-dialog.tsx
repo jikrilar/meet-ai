@@ -16,8 +16,8 @@ export const NewMeetingDialog = ({
 
   return (
     <ResponsiveDialog
-      title="New Meeting"
-      description="Create a new meeting"
+      title="Pertemuan Baru"
+      description="Buat pertemuan baru"
       open={open}
       onOpenChange={onOpenChange}
     >

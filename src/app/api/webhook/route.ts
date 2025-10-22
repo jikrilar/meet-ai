@@ -38,7 +38,7 @@ export async function POST(req: NextRequest) {
   const body = await req.text();
 
   if (!verifySignatureWithSDK(body, signature)) {
-    return NextResponse.json({ error: "Invalid signature" }, { status: 400 });
+    return NextResponse.json({ error: "Invalid signature" }, { status: 401 });
   }
 
   let payload: unknown;
@@ -62,13 +62,7 @@ export async function POST(req: NextRequest) {
       .select()
       .from(meetings)
       .where(
-        and(
-          eq(meetings.id, meetingId),
-          not(eq(meetings.status, "completed")),
-          not(eq(meetings.status, "active")),
-          not(eq(meetings.status, "cancelled")),
-          not(eq(meetings.status, "processing"))
-        )
+        and(eq(meetings.id, meetingId), not(eq(meetings.status, "completed")))
       );
 
     if (!existingMeeting) {
@@ -101,6 +95,7 @@ export async function POST(req: NextRequest) {
 
     realtimeClient.updateSession({
       instructions: existingAgent.instructions,
+      turn_detection: { type: "server_vad" },
     });
   } else if (eventType === "call.session_participant_left") {
     const event = payload as CallSessionParticipantLeftEvent;

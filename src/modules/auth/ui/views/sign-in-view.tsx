@@ -50,12 +50,12 @@ export const SignInView = () => {
       {
         email: data.email,
         password: data.password,
-        callbackURL: "/",
+        callbackURL: "/agents",
       },
       {
         onSuccess: () => {
           setPending(false);
-          router.push("/");
+          router.push("/agents");
         },
         onError: ({ error }) => {
           setPending(false);
@@ -72,7 +72,7 @@ export const SignInView = () => {
     authClient.signIn.social(
       {
         provider: provider,
-        callbackURL: "/",
+        callbackURL: "/agents",
       },
       {
         onSuccess: () => {
@@ -94,9 +94,9 @@ export const SignInView = () => {
             <form onSubmit={form.handleSubmit(onSubmit)} className="p-6 md:p-8">
               <div className="flex flex-col gap-6">
                 <div className="flex flex-col items-center text-center">
-                  <h1 className="text-2xl font-bold">Welcome back</h1>
+                  <h1 className="text-2xl font-bold">Selamat Datang kembali</h1>
                   <p className="text-muted-foreground text-balance">
-                    Login to your account
+                    Masuk ke akun Anda
                   </p>
                 </div>
                 <div className="grid gap-3">
@@ -109,7 +109,7 @@ export const SignInView = () => {
                         <FormControl>
                           <Input
                             type="email"
-                            placeholder="j@example.com"
+                            placeholder="jikril@example.com"
                             {...field}
                           />
                         </FormControl>
@@ -124,7 +124,7 @@ export const SignInView = () => {
                     name="password"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Password</FormLabel>
+                        <FormLabel>Kata Sandi</FormLabel>
                         <FormControl>
                           <Input
                             type="password"
@@ -144,11 +144,11 @@ export const SignInView = () => {
                   </Alert>
                 )}
                 <Button disabled={pending} type="submit" className="w-full">
-                  Sign in
+                  Masuk
                 </Button>
                 <div className="after:border-border relative text-center text-sm after:absolute after:inset-0 after:top-1/2 after:z-0 after:items-center after:border-t">
                   <span className="bg-card text-muted-foreground relative z-10 px-2">
-                    Or continue with
+                    Atau lanjutkan dengan
                   </span>
                 </div>
                 <div className="grid grid-cols-2 gap-4">
@@ -172,12 +172,12 @@ export const SignInView = () => {
                   </Button>
                 </div>
                 <div className="text-center text-sm">
-                  Don&apos;t have an account?{" "}
+                  Belum punya akun?{" "}
                   <Link
                     href="/sign-up"
                     className="underline underline-offset-4"
                   >
-                    Sign up
+                    Mendaftar
                   </Link>
                 </div>
               </div>
@@ -191,13 +191,13 @@ export const SignInView = () => {
               width={100}
               height={100}
             />
-            <p className="text-2xl font-semibold text-white">Meet.AI</p>
+            <p className="text-2xl font-semibold text-white">Meet AI</p>
           </div>
         </CardContent>
       </Card>
       <div className="text-muted-foreground *:[a]:hover:text-primary text-center text-xs text-balance *[a]:underline-offset-4">
-        By clicking continue, you agree to our <a href="#">Terms of Service</a>{" "}
-        and <a href="#">Privacy Policy</a>
+        Dengan mengklik lanjutkan, Anda menyetujui{" "}
+        <a href="#">Ketentuan Layanan</a> dan <a href="#">Kebijakan Privasi</a>
       </div>
     </div>
   );

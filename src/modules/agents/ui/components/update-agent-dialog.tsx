@@ -15,8 +15,8 @@ export const UpdateAgentDialog = ({
 }: UpdateAgentDialogProps) => {
   return (
     <ResponsiveDialog
-      title="Edit Agent"
-      description="Edit the agent details"
+      title="Ubah Agen"
+      description="Ubah detail agen AI"
       open={open}
       onOpenChange={onOpenChange}
     >

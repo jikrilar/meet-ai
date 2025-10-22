@@ -74,11 +74,11 @@ export const DashboardUserButton = () => {
               onClick={() => authClient.customer.portal()}
             >
               <CreditCardIcon className="size-4 text-black" />
-              Billing
+              Penagihan
             </Button>
             <Button variant="outline" onClick={onLogout}>
               <LogOutIcon className="size-4 text-black" />
-              Logout
+              Keluar
             </Button>
           </DrawerFooter>
         </DrawerContent>
@@ -120,14 +120,14 @@ export const DashboardUserButton = () => {
           onClick={() => authClient.customer.portal()}
           className="cursor-pointer flex items-center justify-between"
         >
-          Billing
+          Penagihan
           <CreditCardIcon className="size-4" />
         </DropdownMenuItem>
         <DropdownMenuItem
           className="cursor-pointer flex items-center justify-between"
           onClick={onLogout}
         >
-          Logout
+          Keluar
           <LogOutIcon className="size-4" />
         </DropdownMenuItem>
       </DropdownMenuContent>

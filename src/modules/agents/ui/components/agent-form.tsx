@@ -112,9 +112,9 @@ export const AgentForm = ({
           control={form.control}
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Name</FormLabel>
+              <FormLabel>Nama</FormLabel>
               <FormControl>
-                <Input {...field} placeholder="e.g. Math tutor" />
+                <Input {...field} placeholder="Guru Les Matematika" />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -125,11 +125,11 @@ export const AgentForm = ({
           control={form.control}
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Instructions</FormLabel>
+              <FormLabel>Instruksi</FormLabel>
               <FormControl>
                 <Textarea
                   {...field}
-                  placeholder="You are a helpful math assistant that can answer questions and help with assignments"
+                  placeholder="Anda adalah asisten matematika yang membantu dan dapat menjawab pertanyaan dan membantu tugas"
                 />
               </FormControl>
               <FormMessage />
@@ -144,11 +144,11 @@ export const AgentForm = ({
               type="button"
               onClick={() => onCancel()}
             >
-              Cancel
+              Batal
             </Button>
           )}
           <Button disabled={isPending} type="submit">
-            {isEdit ? "Update" : "Create"}
+            {isEdit ? "Perbarui" : "Buat"}
           </Button>
         </div>
       </form>

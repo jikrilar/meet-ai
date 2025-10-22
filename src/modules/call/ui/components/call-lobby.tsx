@@ -42,8 +42,8 @@ const DisabledVideoPreview = () => {
 const AllowBrowserPermissions = () => {
   return (
     <p className="text-sm">
-      Please grant your browser a permission to access your camera and
-      microphone.
+      Harap berikan izin kepada browser Anda untuk mengakses kamera dan mikrofon
+      Anda
     </p>
   );
 };
@@ -61,8 +61,8 @@ export const CallLobby = ({ onJoin }: Props) => {
       <div className="py-4 px-8 flex flex-1 items-center justify-center">
         <div className="flex flex-col items-center justify-center gap-y-6 bg-background rounded-lg p-10 shadow-sm">
           <div className="flex flex-col gap-y-2 text-center">
-            <h6 className="text-lg font-medium">Ready to join?</h6>
-            <p className="text-sm">Set up your call before joining</p>
+            <h6 className="text-lg font-medium">Siap bergabung?</h6>
+            <p className="text-sm">Atur panggilan Anda sebelum bergabung</p>
           </div>
           <VideoPreview
             DisabledVideoPreview={
@@ -77,11 +77,11 @@ export const CallLobby = ({ onJoin }: Props) => {
           </div>
           <div className="flex gap-x-2 justify-between w-full">
             <Button asChild variant="ghost">
-              <Link href="/meetings">Cancel</Link>
+              <Link href="/meetings">Batal</Link>
             </Button>
             <Button onClick={onJoin}>
               <LogInIcon />
-              Join Call
+              Gabung Panggilan
             </Button>
           </div>
         </div>

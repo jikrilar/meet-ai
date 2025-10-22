@@ -39,7 +39,8 @@ export const columns: ColumnDef<AgentsGetMany[number]>[] = [
       >
         <VideoIcon className="text-blue-700" />
         {row.original.meetingCount}{" "}
-        {row.original.meetingCount === 1 ? "meeting" : "meetings"}
+        {/* {row.original.meetingCount === 1 ? "meeting" : "meetings"} */}
+        pertemuan
       </Badge>
     ),
   },

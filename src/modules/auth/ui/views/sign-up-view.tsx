@@ -59,11 +59,11 @@ export const SignUpView = () => {
         name: data.name,
         email: data.email,
         password: data.password,
-        callbackURL: "/",
+        callbackURL: "/agents",
       },
       {
         onSuccess: () => {
-          router.push("/");
+          router.push("/agents");
           setPending(false);
         },
         onError: ({ error }) => {
@@ -81,7 +81,7 @@ export const SignUpView = () => {
     authClient.signIn.social(
       {
         provider: provider,
-        callbackURL: "/",
+        callbackURL: "/agents",
       },
       {
         onSuccess: () => {
@@ -103,9 +103,9 @@ export const SignUpView = () => {
             <form onSubmit={form.handleSubmit(onSubmit)} className="p-6 md:p-8">
               <div className="flex flex-col gap-6">
                 <div className="flex flex-col items-center text-center">
-                  <h1 className="text-2xl font-bold">Let&apos;s get started</h1>
+                  <h1 className="text-2xl font-bold">Ayo kita mulai</h1>
                   <p className="text-muted-foreground text-balance">
-                    Create your account
+                    Buat akun Anda
                   </p>
                 </div>
                 <div className="grid gap-3">
@@ -114,7 +114,7 @@ export const SignUpView = () => {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Name</FormLabel>
+                        <FormLabel>Nama</FormLabel>
                         <FormControl>
                           <Input
                             type="text"
@@ -137,7 +137,7 @@ export const SignUpView = () => {
                         <FormControl>
                           <Input
                             type="email"
-                            placeholder="j@example.com"
+                            placeholder="jikril@example.com"
                             {...field}
                           />
                         </FormControl>
@@ -152,7 +152,7 @@ export const SignUpView = () => {
                     name="password"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Password</FormLabel>
+                        <FormLabel>Kata Sandi</FormLabel>
                         <FormControl>
                           <Input
                             type="password"
@@ -171,7 +171,7 @@ export const SignUpView = () => {
                     name="confirmPassword"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Confirm Password</FormLabel>
+                        <FormLabel>Konfirmasi Kata Sandi</FormLabel>
                         <FormControl>
                           <Input
                             type="password"
@@ -191,11 +191,11 @@ export const SignUpView = () => {
                   </Alert>
                 )}
                 <Button disabled={pending} type="submit" className="w-full">
-                  Sign up
+                  Mendaftar
                 </Button>
                 <div className="after:border-border relative text-center text-sm after:absolute after:inset-0 after:top-1/2 after:z-0 after:items-center after:border-t">
                   <span className="bg-card text-muted-foreground relative z-10 px-2">
-                    Or continue with
+                    Atau lanjutkan dengan
                   </span>
                 </div>
                 <div className="grid grid-cols-2 gap-4">
@@ -219,18 +219,18 @@ export const SignUpView = () => {
                   </Button>
                 </div>
                 <div className="text-center text-sm">
-                  Already have an account?{" "}
+                  Sudah punya akun?{" "}
                   <Link
                     href="/sign-in"
                     className="underline underline-offset-4"
                   >
-                    Sign in
+                    Masuk
                   </Link>
                 </div>
               </div>
             </form>
           </Form>
-          <div className="bg-radial from-green-700 to-green-900 relative hidden md:flex flex-col gap-y-4 items-center justify-center">
+          <div className="bg-radial from-sidebar-accent to-sidebar relative hidden md:flex flex-col gap-y-4 items-center justify-center">
             <Image
               src="/logo.svg"
               alt="Image"
@@ -238,13 +238,13 @@ export const SignUpView = () => {
               width={100}
               height={100}
             />
-            <p className="text-2xl font-semibold text-white">Meet.AI</p>
+            <p className="text-2xl font-semibold text-white">Meet AI</p>
           </div>
         </CardContent>
       </Card>
       <div className="text-muted-foreground *:[a]:hover:text-primary text-center text-xs text-balance *[a]:underline-offset-4">
-        By clicking continue, you agree to our <a href="#">Terms of Service</a>{" "}
-        and <a href="#">Privacy Policy</a>
+        Dengan mengklik lanjutkan, Anda menyetujui{" "}
+        <a href="#">Ketentuan Layanan</a> dan <a href="#">Kebijakan Privasi</a>
       </div>
     </div>
   );

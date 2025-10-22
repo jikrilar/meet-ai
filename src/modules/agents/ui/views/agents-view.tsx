@@ -39,8 +39,8 @@ export const AgentsView = () => {
       />
       {data.items.length === 0 && (
         <EmptyState
-          title="Create your first agent"
-          description="Create an agent to join your meetings. Each agent will follow your instructions and can interact with participants during the call"
+          title="Buat agen AI pertama Anda"
+          description="Buat agen untuk bergabung dengan pertemuan Anda. Setiap agen akan mengikuti instruksi Anda dan dapat berinteraksi dengan peserta selama panggilan."
         />
       )}
     </div>
@@ -50,8 +50,8 @@ export const AgentsView = () => {
 export const AgentsViewLoading = () => {
   return (
     <LoadingState
-      title="Loading Agents"
-      description="This may take a few seconds..."
+      title="Memuat Agen"
+      description="Ini mungkin memakan waktu beberapa detik..."
     />
   );
 };
@@ -59,8 +59,8 @@ export const AgentsViewLoading = () => {
 export const AgentsViewError = () => {
   return (
     <ErrorState
-      title="Error Loading Agents"
-      description="Something went wrong"
+      title="Kesalahan Memuat Agen"
+      description="Coba kembali dalam beberapa saat"
     />
   );
 };

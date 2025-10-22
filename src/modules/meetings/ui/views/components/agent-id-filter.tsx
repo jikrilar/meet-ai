@@ -24,7 +24,7 @@ export const AgentIdFilter = () => {
   return (
     <CommandSelect
       className="h-9"
-      placeholder="Agent"
+      placeholder="Agen"
       options={(data?.items ?? []).map((agent) => ({
         id: agent.id,
         value: agent.id,
